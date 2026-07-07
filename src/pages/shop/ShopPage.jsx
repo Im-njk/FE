@@ -61,8 +61,8 @@ export default function ShopPage() {
       <Breadcrumb items={[{ label: 'Shop' }]} className="mb-6" />
       <div className="flex items-center justify-between mb-8">
         <div>
-          <h1 className="text-2xl md:text-3xl font-bold text-text">Shop All</h1>
-          {data && <p className="text-muted text-sm mt-1">{data.total} products</p>}
+          <h1 className="text-2xl md:text-3xl font-bold text-text">Shop T-Shirts</h1>
+          {data && <p className="text-muted text-sm mt-1">{data.total} tees</p>}
         </div>
         <div className="flex items-center gap-2">
           <Button variant="secondary" size="sm" className="lg:hidden gap-2" onClick={() => setFilterOpen(true)}>

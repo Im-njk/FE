@@ -1,10 +1,10 @@
 export const brand = {
-  name: 'VASTRA',
-  tagline: 'Premium essentials, made affordable.',
-  description: 'Modern fashion for the style-conscious. Quality you can feel, prices you\'ll love.',
+  name: 'Neewears',
+  tagline: 'Premium tees, made affordable.',
+  description: 'India\'s go-to destination for premium t-shirts. From oversized streetwear to everyday essentials — quality cotton, honest prices.',
   currency: 'INR',
   currencySymbol: '₹',
-  email: 'hello@vastra.com',
+  email: 'hello@neewears.com',
   phone: '+91 98765 43210',
   address: '123 Fashion District, Mumbai, Maharashtra 400001',
   social: {

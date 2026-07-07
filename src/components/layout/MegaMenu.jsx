@@ -54,8 +54,8 @@ export function MegaMenu({ isOpen }) {
               ))}
             </ul>
             <div className="mt-6 p-4 rounded-[var(--radius-card)] bg-background">
-              <p className="text-xs font-semibold text-primary uppercase tracking-wider">Limited Edition</p>
-              <p className="text-sm font-medium text-text mt-1">Exclusive drops, limited stock</p>
+              <p className="text-xs font-semibold text-primary uppercase tracking-wider">Limited Edition Tees</p>
+              <p className="text-sm font-medium text-text mt-1">Small-batch prints & washes</p>
               <Link to="/shop?tag=limited" className="text-sm text-primary font-medium mt-2 inline-block hover:underline">
                 Shop Now →
               </Link>

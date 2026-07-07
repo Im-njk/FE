@@ -45,7 +45,7 @@ export default function SearchPage() {
           illustration={<SearchEmptyIllustration />}
           title="No results found"
           description={`We couldn't find anything matching "${query}". Try different keywords.`}
-          actionLabel="Browse All Products"
+          actionLabel="Browse All Tees"
           actionHref="/shop"
         />
       ) : (

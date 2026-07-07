@@ -14,7 +14,7 @@ export function MobileNav({ isOpen, onClose }) {
             onClick={onClose}
             className="block py-3 text-base font-semibold text-text hover:text-primary transition-colors"
           >
-            Shop All
+            Shop All Tees
           </Link>
           {NAV_LINKS.map((link) => (
             <Link

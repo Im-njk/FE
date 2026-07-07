@@ -22,14 +22,14 @@ export default function AboutPage() {
             <motion.div variants={slideUp}>
               <h2 className="text-3xl font-bold text-text">Our Story</h2>
               <p className="text-muted mt-4 leading-relaxed">
-                {brand.name} was born from a simple belief: everyone deserves access to premium fashion without the premium price tag. We combine Scandinavian minimalism with streetwear edge to create essentials that feel luxurious yet remain accessible.
+                {brand.name} was born from a simple belief: everyone deserves a great t-shirt without paying a premium price. We obsess over fabric weight, fit, and wash — from 180 GSM everyday crews to 260 GSM oversized drops.
               </p>
               <p className="text-muted mt-4 leading-relaxed">
-                From our carefully sourced fabrics to our sustainable packaging, every detail is intentional. We're not just selling clothes — we're building a community of style-conscious individuals who value quality, authenticity, and self-expression.
+                Every tee is pre-shrunk, quality tested, and designed in-house. We are not a general fashion store — we do one thing and we do it exceptionally well: premium t-shirts at honest prices.
               </p>
             </motion.div>
             <motion.div variants={slideUp}>
-              <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&auto=format&fit=crop" alt="Our team" className="rounded-[var(--radius-card)] shadow-card" loading="lazy" />
+              <img src="https://images.pexels.com/photos/7671166/pexels-photo-7671166.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Neewears t-shirt collection" className="rounded-[var(--radius-card)] shadow-card" loading="lazy" />
             </motion.div>
           </motion.div>
         </div>
@@ -40,9 +40,9 @@ export default function AboutPage() {
           <SectionHeading title="Our Values" />
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { title: 'Quality First', desc: 'Premium materials and craftsmanship in every piece we create.' },
-              { title: 'Sustainability', desc: 'Eco-friendly packaging and responsible sourcing practices.' },
-              { title: 'Accessibility', desc: 'Luxury aesthetics at prices that don\'t break the bank.' },
+              { title: 'Fabric First', desc: '180–260 GSM cotton, Pima, and Supima — we never compromise on what touches your skin.' },
+              { title: 'Fit Obsessed', desc: 'Oversized, regular, slim — every fit is pattern-tested and graded across XS–XXL.' },
+              { title: 'Honest Pricing', desc: 'Premium tee quality without the markup. Luxury feel, everyday prices.' },
             ].map((v) => (
               <div key={v.title} className="text-center p-6">
                 <h3 className="font-semibold text-lg text-text">{v.title}</h3>

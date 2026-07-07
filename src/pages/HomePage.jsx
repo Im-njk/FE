@@ -17,8 +17,8 @@ import { slideUp, staggerContainer } from '@/animations/variants'
 const trustIcons = { Truck, Shield, RotateCcw, Award }
 
 const promoBanners = [
-  { title: 'Summer Sale', subtitle: 'Up to 40% off', href: '/shop?collection=summer', image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&auto=format&fit=crop' },
-  { title: 'New Collection', subtitle: 'Fresh drops weekly', href: '/shop?sort=newest', image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&auto=format&fit=crop' },
+  { title: 'Summer Tees', subtitle: 'Up to 40% off select styles', href: '/shop?tag=trending', image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&auto=format&fit=crop' },
+  { title: 'New Drops', subtitle: 'Fresh tees every week', href: '/shop?sort=newest', image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&auto=format&fit=crop' },
 ]
 
 const instagramImages = [
@@ -45,7 +45,7 @@ export default function HomePage() {
       <section className="relative min-h-[70vh] md:min-h-[85vh] flex items-center overflow-hidden">
         <img
           src={HERO_IMAGE}
-          alt="Premium fashion lifestyle — models in modern streetwear"
+          alt="People wearing premium Neewears t-shirts"
           className="absolute inset-0 h-full w-full object-cover"
           loading="eager"
           fetchPriority="high"
@@ -59,10 +59,10 @@ export default function HomePage() {
             className="max-w-xl"
           >
             <motion.p variants={slideUp} className="text-primary-foreground text-sm font-semibold uppercase tracking-widest text-white/80 mb-4">
-              New Season 2026
+              New Tee Drops 2026
             </motion.p>
             <motion.h1 variants={slideUp} className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] tracking-tight">
-              Style That<br />Speaks You
+              Tees That<br />Define You
             </motion.h1>
             <motion.p variants={slideUp} className="mt-4 text-lg text-white/80 max-w-md">
               {brand.description}
@@ -70,7 +70,7 @@ export default function HomePage() {
             <motion.div variants={slideUp} className="mt-8 flex flex-wrap gap-4">
               <Link to="/shop">
                 <Button size="lg" className="gap-2">
-                  Shop Collection <ArrowRight className="h-4 w-4" />
+                  Shop Tees <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
               <Link to="/shop?tag=limited">
@@ -97,7 +97,7 @@ export default function HomePage() {
       {/* Featured Categories */}
       <section className="py-12 md:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="Shop by Category" subtitle="Find your perfect style across our curated collections" />
+          <SectionHeading title="Shop by Fit & Style" subtitle="Eight t-shirt categories — from oversized streetwear to premium cotton essentials" />
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {categories.slice(0, 8).map((cat, i) => (
               <motion.div
@@ -144,10 +144,10 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-black/50" />
             <div className="relative p-8 md:p-16 max-w-lg">
               <p className="text-white/80 text-sm font-semibold uppercase tracking-wider">Limited Edition</p>
-              <h2 className="text-3xl md:text-4xl font-bold text-white mt-2">Exclusive Drops</h2>
-              <p className="text-white/80 mt-3">Once they're gone, they're gone. Shop our limited collection before it sells out.</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mt-2">Limited Edition Tees</h2>
+              <p className="text-white/80 mt-3">Exclusive prints and small-batch washes. Once they sell out, they are gone for good.</p>
               <Link to="/shop?tag=limited" className="inline-block mt-6">
-                <Button>Shop Limited</Button>
+                <Button>Shop Limited Tees</Button>
               </Link>
             </div>
           </div>
@@ -176,7 +176,7 @@ export default function HomePage() {
       {/* Why Choose Us */}
       <section className="py-12 md:py-16 bg-card">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="Why Choose Us" subtitle="The VASTRA difference" />
+          <SectionHeading title="Why Choose Us" subtitle={`The ${brand.name} difference`} />
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {TRUST_BADGES.map((badge, i) => {
               const Icon = trustIcons[badge.icon]
@@ -255,8 +255,8 @@ export default function HomePage() {
       <section className="py-12 md:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-[var(--radius-card)] bg-text p-8 md:p-16 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold text-white">Stay in the Loop</h2>
-            <p className="text-white/70 mt-2 max-w-md mx-auto">Subscribe for exclusive offers, new arrivals, and style inspiration.</p>
+            <h2 className="text-2xl md:text-3xl font-bold text-white">Get Tee Updates</h2>
+            <p className="text-white/70 mt-2 max-w-md mx-auto">New drops, restocks, and exclusive offers — straight to your inbox.</p>
             <form className="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onSubmit={(e) => e.preventDefault()}>
               <input
                 type="email"

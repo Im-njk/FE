@@ -3,10 +3,10 @@ import { motion } from 'framer-motion'
 import { X } from 'lucide-react'
 
 const messages = [
-  'Free shipping on orders above ₹999',
-  'New Summer Collection — Shop Now',
+  'Free shipping on tee orders above ₹999',
+  'New Graphic Tees — Shop Now',
   'Use code WELCOME10 for 10% off your first order',
-  '30-day hassle-free returns',
+  '30-day hassle-free returns on all tees',
 ]
 
 export function AnnouncementBar() {

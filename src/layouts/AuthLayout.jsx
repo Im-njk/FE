@@ -10,7 +10,7 @@ export function AuthLayout() {
       <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden">
         <img
           src={AUTH_IMAGE}
-          alt="Fashion lifestyle"
+          alt="Premium t-shirt lifestyle"
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="relative z-10 flex flex-col justify-end p-12 bg-gradient-to-t from-black/60 to-transparent w-full">

@@ -6,10 +6,10 @@ import { Button } from '@/components/ui/Button'
 
 const footerLinks = {
   shop: [
-    { label: 'All Products', href: '/shop' },
-    { label: 'New Arrivals', href: '/shop?sort=newest' },
-    { label: 'Best Sellers', href: '/shop?tag=bestseller' },
-    { label: 'Limited Edition', href: '/shop?tag=limited' },
+    { label: 'All T-Shirts', href: '/shop' },
+    { label: 'Oversized Tees', href: '/category/oversized-t-shirts' },
+    { label: 'Graphic Tees', href: '/category/graphic-t-shirts' },
+    { label: 'Premium Cotton', href: '/category/premium-cotton-t-shirts' },
   ],
   support: [
     { label: 'Contact Us', href: '/contact' },
@@ -38,7 +38,7 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <Link to="/" className="text-xl font-extrabold text-text">{brand.name}</Link>
-            <p className="mt-3 text-sm text-muted leading-relaxed">{brand.tagline}</p>
+            <p className="mt-3 text-sm text-muted leading-relaxed">Premium t-shirts for every style. {brand.tagline}</p>
             <div className="flex gap-3 mt-4">
               {socialIcons.map(({ icon: Icon, href, label }) => (
                 <a
@@ -90,7 +90,7 @@ export function Footer() {
 
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <h4 className="text-sm font-semibold text-text mb-4">Newsletter</h4>
-            <p className="text-sm text-muted mb-3">Get 10% off your first order.</p>
+            <p className="text-sm text-muted mb-3">Get 10% off your first tee order.</p>
             <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
               <input
                 type="email"
